@@ -43,7 +43,7 @@ export const projectsData = [
     title: "EducaBea — Web educativa",
     description: "Web de contenidos educativos de una clienta. Migré el contenido de Sanity a PostgreSQL y ahora lo gestiona desde el panel propio; newsletter con Resend.",
     tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Resend", "Docker"],
-    liveUrl: "https://educabea.es",
+    liveUrl: "https://educabea.com",
     repoUrl: null,
     imageUrl: "/proyectos-img/educabea.webp",
     featured: true,
