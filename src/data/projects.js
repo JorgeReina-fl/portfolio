@@ -53,7 +53,7 @@ export const projectsData = [
     title: "Alicatados JR — Web corporativa",
     description: "Web corporativa de una empresa de reformas de Elche: 24 páginas generadas de forma estática, animaciones con GSAP y Framer Motion, formulario de contacto y SEO técnico (sitemap, robots, JSON-LD). Migrada de Vercel a infraestructura propia.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP", "Docker"],
-    liveUrl: "https://alicatadosjr.com",
+    liveUrl: "https://alicatadosjr.es",
     repoUrl: null,
     imageUrl: "/proyectos-img/alicatados-jr.webp",
     featured: true,
